@@ -1433,4 +1433,195 @@ padding: 16px;
 font-size: 0.8rem;
 }
 }
-    
+    /* ===== MOLECULAB 2.0 DARK THEME ===== */
+:root {
+    color-scheme: dark;
+    --bg: #080f1e;
+    --white: #111d32;
+    --text: #e8f0ff;
+    --muted: #9aabc5;
+    --border: #263751;
+    --dark: #050b16;
+    --shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+.navbar,
+.menu-button,
+.search-box,
+.search-chip,
+.visual-label,
+.molecule-card,
+.feature-card,
+.developer-section,
+.developer-card,
+.property-item,
+.property-card,
+.result-panel {
+    background: #111d32;
+    color: var(--text);
+}
+
+.nav-links {
+    background: #111d32;
+}
+
+.nav-links a {
+    color: #b4c4dc;
+}
+
+.hero {
+    background:
+        radial-gradient(ellipse at 80% 35%, rgba(40, 100, 240, 0.18), transparent 36%),
+        linear-gradient(135deg, #080f1e, #101e36);
+}
+
+.explorer-section,
+.features-section {
+    background: #0b1425;
+}
+
+.molecule-summary,
+.molecule-structure,
+.result-placeholder,
+.result-error {
+    background: #16243a;
+    color: var(--text);
+}
+
+.molecule-result {
+    background: #111d32;
+    color: var(--text);
+    border-color: var(--border);
+}
+
+.molecule-result h2,
+.molecule-result h3 {
+    color: var(--text);
+}
+
+.property-card {
+    background: #17263e;
+    border-color: var(--border);
+}
+
+.property-value,
+.smiles-value {
+    color: #75baff;
+}
+
+.smiles-value {
+    background: #0b172a;
+    border-color: var(--border);
+}
+
+.footer {
+    background: #050b16;
+    color: var(--text);
+}
+
+.footer > p,
+.card-description,
+.feature-card p,
+.developer-info > p {
+    color: var(--muted);
+}:root {
+    color-scheme: dark;
+    --bg: #080f1e;
+    --white: #111d32;
+    --text: #e8f0ff;
+    --muted: #9aabc5;
+    --border: #263751;
+    --dark: #050b16;
+    --shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+.navbar,
+.menu-button,
+.search-box,
+.search-chip,
+.visual-label,
+.molecule-card,
+.feature-card,
+.developer-section,
+.developer-card,
+.property-item,
+.property-card,
+.result-panel {
+    background: #111d32;
+    color: var(--text);
+}
+
+.nav-links {
+    background: #111d32;
+}
+
+.nav-links a {
+    color: #b4c4dc;
+}
+
+.hero {
+    background:
+        radial-gradient(ellipse at 80% 35%, rgba(40, 100, 240, 0.18), transparent 36%),
+        linear-gradient(135deg, #080f1e, #101e36);
+}
+
+.explorer-section,
+.features-section {
+    background: #0b1425;
+}
+
+.molecule-summary,
+.molecule-structure,
+.result-placeholder,
+.result-error {
+    background: #16243a;
+    color: var(--text);
+}
+
+.molecule-result {
+    background: #111d32;
+    color: var(--text);
+    border-color: var(--border);
+}
+
+.molecule-result h2,
+.molecule-result h3 {
+    color: var(--text);
+}
+
+.property-card {
+    background: #17263e;
+    border-color: var(--border);
+}
+
+.property-value,
+.smiles-value {
+    color: #75baff;
+}
+
+.smiles-value {
+    background: #0b172a;
+    border-color: var(--border);
+}
+
+.footer {
+    background: #050b16;
+    color: var(--text);
+}
+
+.footer > p,
+.card-description,
+.feature-card p,
+.developer-info > p {
+    color: var(--muted);
+}
